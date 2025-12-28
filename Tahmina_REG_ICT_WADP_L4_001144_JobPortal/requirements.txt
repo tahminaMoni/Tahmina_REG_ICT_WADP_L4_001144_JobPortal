@@ -1,0 +1,6 @@
+Django==6.0
+mysqlclient
+PyMySQL
+Pillow
+sqlparse
+asgiref
